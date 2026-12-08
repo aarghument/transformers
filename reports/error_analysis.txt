@@ -1,0 +1,308 @@
+=== АНАЛИЗ ОШИБОК ===
+
+=== ОБЩАЯ СТАТИСТИКА ===
+
+Всего текстов: 1000
+Всего ошибок: 46
+Верных предсказаний: 954
+Доля ошибок: 4.60%
+Средняя длина всех текстов: 132
+Средняя длина ошибочных текстов: 152
+Средняя длина правильно классифицированных текстов: 131
+
+
+=== СТАТИСТИКА ПО КЛАССАМ ===
+
+     class  false_positives  false_negatives
+Irrelevant               10               10
+  Negative                7                5
+   Neutral               14               20
+  Positive               15               11
+
+=== НАИБОЛЕЕ ЧАСТЫЕ ОШИБКИ ===
+
+true_label pred_label  count
+   Neutral   Positive      9
+   Neutral Irrelevant      8
+  Positive    Neutral      8
+Irrelevant   Positive      6
+  Negative    Neutral      4
+   Neutral   Negative      3
+Irrelevant   Negative      2
+Irrelevant    Neutral      2
+  Positive   Negative      2
+  Negative Irrelevant      1
+  Positive Irrelevant      1
+
+=== CLASS: Irrelevant ===
+
+False Positives: 10
+False Negatives: 10
+
+=== ПРИМЕРЫ FALSE POSITIVES ===
+
+Текст: //The Corruption and Knocking up of Overwatch Babes is a serious Mood atm... pic.twitter.com/QNy4kmgBLV
+Истинный класс: Neutral
+Предсказанный класс: Irrelevant
+
+Текст: feels good to get a Victory in #ApexLegends with your high school buddies. we are all in our late 20's now.  @VictorpMeraz4  @NOLDRAY #FreaksAndGeeks deserved a second season!!!
+Истинный класс: Positive
+Предсказанный класс: Irrelevant
+
+Текст: So good I had to share! Check out all the items I'm loving on @Poshmarkapp from @ShopAngryKitty #poshmark #fashion #style #shopmycloset #pier1 #leagueoflegends: posh.mk/7ZpkTUiSf9 https://t.co/pPGBdxFVm6
+Истинный класс: Neutral
+Предсказанный класс: Irrelevant
+
+Текст: what a joke #TomClancysRainbowSixSiege #XboxShare pic.twitter.com/flxOM0xVub
+Истинный класс: Negative
+Предсказанный класс: Irrelevant
+
+Текст: Quick 4k, 
+#rainbowsixsiege #rainbowsix #ranked #tomclancy #streamer #stream #mixerfamily #mixerlove #mixer #mixerstreamer #mixerstreamersunite #mixerstream 
+
+mixer.com/kn_blunt instagram.com/p/B8xYQEHnNBA/…
+Истинный класс: Neutral
+Предсказанный класс: Irrelevant
+
+=== ПРИМЕРЫ FALSE NEGATIVES ===
+
+Текст: #RTXOn
+@Miki21144689 have no one else ^^ but i have a brother, who would be very happy about it, so again #RTXOn @nvid
+Истинный класс: Irrelevant
+Предсказанный класс: Positive
+
+Текст: Red Dead Redemption 2 Load Times
+Xbox Series X: 38 Seconds
+PS5: 10-12 Seconds
+#XboxSeriesX #PS5 Yet again Sony still have the better machine
+Истинный класс: Irrelevant
+Предсказанный класс: Positive
+
+Текст: Worst thing about #PUBG banned is that all the players didn’t knew this ban till the App shown error in playing as non of them is in Social Media nor watch any NEWS 🤣🤣
+
+#PUBGMOBILE
+Истинный класс: Irrelevant
+Предсказанный класс: Negative
+
+Текст: You might need a Business Lawyer when your business has been threatened with a lawsuit.  
+
+#BusinessLawyer #GTA #Etobicoke
+Истинный класс: Irrelevant
+Предсказанный класс: Neutral
+
+Текст: Leaked FIFA 21 GTA 6 gameplay
+open the link for LEAKED nudes/photos of:
+Lana Rhoades
+Riley Reid
+Abella danger
+Mia Malkova
+Eva elfie
+Brandi love
+mia khalifa 
+atumn falls
+Nicole Aniston
+Lena Paul
+-Elsa jean
+-harry styles
+-john Cena
+-bts
+-zsmitty
+-Zoe Laverne
+bit.ly/32e2jXt
+Истинный класс: Irrelevant
+Предсказанный класс: Negative
+
+
+
+=== CLASS: Negative ===
+
+False Positives: 7
+False Negatives: 5
+
+=== ПРИМЕРЫ FALSE POSITIVES ===
+
+Текст: Solo Q and this freak is spinning as fast as he can to lower the FPS. 
+I thought they took this bs out
+
+@Rainbow6Game https://t.co/mlvHMu4qeZ
+Истинный класс: Neutral
+Предсказанный класс: Negative
+
+Текст: It's great that big companies can't do everything... Otherwise today we would have had yellow pages, Yahoo. #Google wouldn't have been able to give us all the cool product thinking. The optimist in me says @zoom_us is a disrupter and there are many more.. #GoogleMeet @airmeet_com
+Истинный класс: Positive
+Предсказанный класс: Negative
+
+Текст: Mori😻😻😻😻
+Истинный класс: Neutral
+Предсказанный класс: Negative
+
+Текст: Worst thing about #PUBG banned is that all the players didn’t knew this ban till the App shown error in playing as non of them is in Social Media nor watch any NEWS 🤣🤣
+
+#PUBGMOBILE
+Истинный класс: Irrelevant
+Предсказанный класс: Negative
+
+Текст: Leaked FIFA 21 GTA 6 gameplay
+open the link for LEAKED nudes/photos of:
+Lana Rhoades
+Riley Reid
+Abella danger
+Mia Malkova
+Eva elfie
+Brandi love
+mia khalifa 
+atumn falls
+Nicole Aniston
+Lena Paul
+-Elsa jean
+-harry styles
+-john Cena
+-bts
+-zsmitty
+-Zoe Laverne
+bit.ly/32e2jXt
+Истинный класс: Irrelevant
+Предсказанный класс: Negative
+
+=== ПРИМЕРЫ FALSE NEGATIVES ===
+
+Текст: Leaked memo excoriates #Facebook’s ‘slapdash and haphazard’ response to global political manipulation dlvr.it/RgbzJD https://t.co/M7JAMQeF7e
+Истинный класс: Negative
+Предсказанный класс: Neutral
+
+Текст: what a joke #TomClancysRainbowSixSiege #XboxShare pic.twitter.com/flxOM0xVub
+Истинный класс: Negative
+Предсказанный класс: Irrelevant
+
+Текст: Plague of Corruption is #1 on Amazon and # 3 on The NY Times bestseller list. pic.twitter.com/mr2gbN43I9
+Истинный класс: Negative
+Предсказанный класс: Neutral
+
+Текст: #Madden20 should make cross play a thing in the next madden! Also gift sending! Streamers would love this and it would help promote the game more with more youtubers being able to send gifts cross platform. @EA_KRAELO @EASPORTS_MUT @EAMaddenNFL
+Истинный класс: Negative
+Предсказанный класс: Neutral
+
+Текст: Welp, #ghostreconbreakpoint 's immersive update got delayed until later next month... pic.twitter.com/rqk5e2fE10
+Истинный класс: Negative
+Предсказанный класс: Neutral
+
+
+
+=== CLASS: Neutral ===
+
+False Positives: 14
+False Negatives: 20
+
+=== ПРИМЕРЫ FALSE POSITIVES ===
+
+Текст: Leaked memo excoriates #Facebook’s ‘slapdash and haphazard’ response to global political manipulation dlvr.it/RgbzJD https://t.co/M7JAMQeF7e
+Истинный класс: Negative
+Предсказанный класс: Neutral
+
+Текст: #Indigo Urgent Care looks to Microsoft Teams and Microsoft’s Power Platform to help deliver quality care and world-class patient experience lnkd.in/eAzWmuB
+Истинный класс: Positive
+Предсказанный класс: Neutral
+
+Текст: Plague of Corruption is #1 on Amazon and # 3 on The NY Times bestseller list. pic.twitter.com/mr2gbN43I9
+Истинный класс: Negative
+Предсказанный класс: Neutral
+
+Текст: #WorldCupAtHome: Five African matches you would love to see from FIFA googlehits.com/worldcupathome… https://t.co/Lvr8g2vhsn
+Истинный класс: Positive
+Предсказанный класс: Neutral
+
+Текст: By combining product #engagement #analytics, #digitalsignage content can now be continuously optimized.  Learn how Johnson & Johnson drove 38% sales lift in beauty and 62% sales lift in OTC.
+
+Learn more: buff.ly/3fCQuPt https://t.co/H09PgAdlCk
+Истинный класс: Positive
+Предсказанный класс: Neutral
+
+=== ПРИМЕРЫ FALSE NEGATIVES ===
+
+Текст: Solo Q and this freak is spinning as fast as he can to lower the FPS. 
+I thought they took this bs out
+
+@Rainbow6Game https://t.co/mlvHMu4qeZ
+Истинный класс: Neutral
+Предсказанный класс: Negative
+
+Текст: //The Corruption and Knocking up of Overwatch Babes is a serious Mood atm... pic.twitter.com/QNy4kmgBLV
+Истинный класс: Neutral
+Предсказанный класс: Irrelevant
+
+Текст: So good I had to share! Check out all the items I'm loving on @Poshmarkapp from @ShopAngryKitty #poshmark #fashion #style #shopmycloset #pier1 #leagueoflegends: posh.mk/7ZpkTUiSf9 https://t.co/pPGBdxFVm6
+Истинный класс: Neutral
+Предсказанный класс: Irrelevant
+
+Текст: cs go ranked! ENG/CRO #fresh twitch.tv/vugidrugi
+Истинный класс: Neutral
+Предсказанный класс: Positive
+
+Текст: Ending season 3 by stealing someone else's kill and eliminating the kill leader. #Apexlegendsclips #gaming #gamer #youtubegaming #gamergirl #ApexLegends #XboxShare https://t.co/LsYMPnrl5d
+Истинный класс: Neutral
+Предсказанный класс: Positive
+
+
+
+=== CLASS: Positive ===
+
+False Positives: 15
+False Negatives: 11
+
+=== ПРИМЕРЫ FALSE POSITIVES ===
+
+Текст: cs go ranked! ENG/CRO #fresh twitch.tv/vugidrugi
+Истинный класс: Neutral
+Предсказанный класс: Positive
+
+Текст: Ending season 3 by stealing someone else's kill and eliminating the kill leader. #Apexlegendsclips #gaming #gamer #youtubegaming #gamergirl #ApexLegends #XboxShare https://t.co/LsYMPnrl5d
+Истинный класс: Neutral
+Предсказанный класс: Positive
+
+Текст: #RTXOn
+@Miki21144689 have no one else ^^ but i have a brother, who would be very happy about it, so again #RTXOn @nvid
+Истинный класс: Irrelevant
+Предсказанный класс: Positive
+
+Текст: Red Dead Redemption 2 Load Times
+Xbox Series X: 38 Seconds
+PS5: 10-12 Seconds
+#XboxSeriesX #PS5 Yet again Sony still have the better machine
+Истинный класс: Irrelevant
+Предсказанный класс: Positive
+
+Текст: Definitely getting this 🔥
+Истинный класс: Irrelevant
+Предсказанный класс: Positive
+
+=== ПРИМЕРЫ FALSE NEGATIVES ===
+
+Текст: #Indigo Urgent Care looks to Microsoft Teams and Microsoft’s Power Platform to help deliver quality care and world-class patient experience lnkd.in/eAzWmuB
+Истинный класс: Positive
+Предсказанный класс: Neutral
+
+Текст: feels good to get a Victory in #ApexLegends with your high school buddies. we are all in our late 20's now.  @VictorpMeraz4  @NOLDRAY #FreaksAndGeeks deserved a second season!!!
+Истинный класс: Positive
+Предсказанный класс: Irrelevant
+
+Текст: #WorldCupAtHome: Five African matches you would love to see from FIFA googlehits.com/worldcupathome… https://t.co/Lvr8g2vhsn
+Истинный класс: Positive
+Предсказанный класс: Neutral
+
+Текст: It's great that big companies can't do everything... Otherwise today we would have had yellow pages, Yahoo. #Google wouldn't have been able to give us all the cool product thinking. The optimist in me says @zoom_us is a disrupter and there are many more.. #GoogleMeet @airmeet_com
+Истинный класс: Positive
+Предсказанный класс: Negative
+
+Текст: By combining product #engagement #analytics, #digitalsignage content can now be continuously optimized.  Learn how Johnson & Johnson drove 38% sales lift in beauty and 62% sales lift in OTC.
+
+Learn more: buff.ly/3fCQuPt https://t.co/H09PgAdlCk
+Истинный класс: Positive
+Предсказанный класс: Neutral
+
+
+
+=== НАБЛЮДЕНИЯ ===
+
+Наиболее частая ошибка: Neutral -> Positive. Количество: 9.
+Разница средней длины ошибочных текстов и всех текстов: +20.4 символов.
+Средняя уверенность модели при ошибках: 0.8213.

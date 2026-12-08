@@ -1,0 +1,15 @@
+Model: distilbert-base-uncased
+Classifier: LogisticRegression
+Macro F1: 0.5729
+
+Classification report:
+              precision    recall  f1-score   support
+
+  Irrelevant       0.51      0.34      0.41      2575
+    Negative       0.64      0.75      0.69      4472
+     Neutral       0.58      0.54      0.56      3622
+    Positive       0.60      0.66      0.63      4131
+
+    accuracy                           0.60     14800
+   macro avg       0.58      0.57      0.57     14800
+weighted avg       0.59      0.60      0.59     14800

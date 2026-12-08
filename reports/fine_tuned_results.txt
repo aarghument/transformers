@@ -1,0 +1,6 @@
+Model: distilbert-base-uncased
+Epochs: 3
+Batch size: 16
+Learning rate: 2e-05
+Final Validation F1: 0.9114
+Final Validation Accuracy: 0.9119
