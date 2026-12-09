@@ -24,16 +24,16 @@ API будет доступен на http://127.0.0.1:8000
 
 ### Fine-tuned модель:
 - F1 (macro): 0.9531
-- Accuracy: 0.9540
+- Accuracy: 0.954
 
 ### Baseline модель:
-- F1 (macro): 0.6082
-- Accuracy: 0.6280
+- F1 (macro): 0.6098
+- Accuracy:  0.629
 
 
 ### Улучшение:
-- F1 : +0.3449
-- Accuracy : +0.3260
+- F1 : +0.3433
+- Accuracy : +0.325
 
 ## Использование в коде
 ```python
