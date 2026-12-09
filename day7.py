@@ -2,7 +2,7 @@ from pathlib import Path
 
 import pandas as pd
 
-DATASET_PATH = Path("reports/day6_predictions.csv")
+DATASET_PATH = Path("reports/predictions.csv")
 RESULTS_PATH = Path("reports/error_analysis.txt")
 NUM_EXAMPLES = 5
 
@@ -195,7 +195,7 @@ def main():
     errors = get_errors(df)
 
     errors.to_csv(
-        "classification_errors.csv",
+        "reports/classification_errors.csv",
         index=False,
         encoding="utf-8",
     )

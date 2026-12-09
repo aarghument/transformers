@@ -34,7 +34,7 @@ API будет доступен на http://127.0.0.1:8000
 ### Улучшение:
 - F1 : +0.3449
 - Accuracy : +0.3260
-- 
+
 ## Использование в коде
 ```python
 from transformers import AutoModelForSequenceClassification, AutoTokenizer

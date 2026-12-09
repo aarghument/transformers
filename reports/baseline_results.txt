@@ -1,6 +1,6 @@
 Model: distilbert-base-uncased
 Classifier: LogisticRegression
-Macro F1: 0.5729
+Macro F1: 0.5727
 
 Classification report:
               precision    recall  f1-score   support

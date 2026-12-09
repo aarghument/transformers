@@ -4,7 +4,7 @@ import joblib
 import numpy as np
 import pandas as pd
 import torch
-from day4 import get_cls_embeddings, tokenize_texts
+from src.embeddings import get_cls_embeddings, tokenize_texts
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import classification_report, f1_score
 from sklearn.model_selection import train_test_split
@@ -38,10 +38,7 @@ def train_logreg(
         random_state=42,
     )
 
-    classifier = LogisticRegression(
-        max_iter=1000,
-        n_jobs=-1,
-    )
+    classifier = LogisticRegression(max_iter=1000)
 
     classifier.fit(X_train, y_train)
 

@@ -5,14 +5,14 @@ Fine-tuned Model:
   Accuracy: 0.9540
 
 Baseline Model:
-  Macro F1: 0.6082
-  Accuracy: 0.6280
+  Macro F1: 0.6098
+  Accuracy: 0.6290
 
 Изменение метрик:
-  F1 difference: +0.3449
-  Accuracy difference: +0.3260
-  F1 improvement: +56.71%
-  Accuracy improvement: +51.91%
+  F1 difference: +0.3433
+  Accuracy difference: +0.3250
+  F1 improvement: +56.31%
+  Accuracy improvement: +51.67%
 
 === Fine-tuned Classification Report ===
 
@@ -31,10 +31,10 @@ weighted avg       0.95      0.95      0.95      1000
 
               precision    recall  f1-score   support
 
-  Irrelevant       0.66      0.39      0.49       172
+  Irrelevant       0.66      0.40      0.49       172
     Negative       0.62      0.78      0.69       266
      Neutral       0.63      0.55      0.59       285
-    Positive       0.63      0.70      0.66       277
+    Positive       0.63      0.71      0.66       277
 
     accuracy                           0.63      1000
    macro avg       0.63      0.61      0.61      1000
