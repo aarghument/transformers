@@ -1,0 +1,49 @@
+name: Model Loading Check
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  model-check:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          lfs: true
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Check Git LFS objects
+        run: git lfs fsck
+
+      - name: Check model loading
+        run: |
+          python - <<'PY'
+          from transformers import (
+              AutoTokenizer,
+              AutoModelForSequenceClassification,
+          )
+
+          path = "./fine_tuned_model"
+
+          tokenizer = AutoTokenizer.from_pretrained(
+              path, local_files_only=True
+          )
+          model = AutoModelForSequenceClassification.from_pretrained(
+              path, local_files_only=True
+          )
+
+          print("Model and tokenizer loaded successfully")
+          PY
