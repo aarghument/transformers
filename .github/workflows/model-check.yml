@@ -47,3 +47,17 @@ jobs:
 
           print("Model and tokenizer loaded successfully")
           PY
+
+      - name: Start api and test prediction
+        run: |
+          uvicorn api:app --host 127.0.0.1 --port 8000 &
+          SERVER_PID=$!
+          trap 'kill $SERVER_PID 2>/dev/null || true' EXIT
+      
+          curl --fail --retry 30 --retry-connrefused --retry-delay 2 \
+            http://127.0.0.1:8000/docs
+      
+          curl --fail-with-body \
+            -X POST http://127.0.0.1:8000/predict \
+            -H "Content-Type: application/json" \
+            -d '{"text": "Movie was so good!"}'
